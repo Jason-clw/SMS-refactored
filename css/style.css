@@ -79,79 +79,96 @@ img {
 }
 
 
+/* Modernized Layout */
 .contenedor-cal {
   text-align: center;
   display: flex;
   justify-content: center;
   background-color: var(--primario);
-}
-
-.header {
-  font-size: 35px;
-  font-family: 'Luckiest Guy', cursive;
-  text-shadow: 0 2px 3px rgba(15, 15, 15, 0.507);
+  padding: 20px 10px;
 }
 
 .contenido {
-  border: #ffffff 3px solid;
-  padding: 10px;
+  border: rgba(255,255,255,0.2) 1px solid;
+  padding: 30px 20px;
+  max-width: 500px;
   width: 100%;
-  border-radius: 10px;
+  border-radius: 15px;
   background-color: #9dbeb9;
-  height: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
 }
 
 .contenido h2 {
   text-transform: uppercase;
-  font-size: 2rem;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: var(--primario);
 }
 
-.controladores {
+/* Addons Section Styling */
+.add {
   text-align: center;
-  margin-top: 25px;
+  margin: 30px 0 10px 0;
+  padding-top: 20px;
+  border-top: 2px dashed var(--primario);
+  font-size: 2.2rem;
+  font-family: var(--fuentePrincipal);
 }
 
-input[type=text] {
+input[type=number] {
   color: #ffffff;
   padding: 12px 20px;
-  border-radius: 10px;
-  width: 50%;
+  border-radius: 8px;
+  width: 80%;
+  border: none;
   background-color: var(--primario);
   font-family: var(--fuenteSecundaria);
-}
-
-
-.main-container {
-  display: flex;
-  justify-content: center;
-}
-
-#main {
-  font-family: var(--fuenteSecundaria);
-  color: #ffffff;
+  font-size: 2rem;
   text-align: center;
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+}
+
+input[type=number]:focus {
+  outline: 2px solid var(--bg);
+  transform: scale(1.02);
+}
+
+/* Buttons */
+.controladores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
 }
 
 .btn {
-  border: var(--primario) 1px solid;
-  border-radius: 5px;
+  background-color: var(--primario);
+  color: white;
+  padding: 15px 5px;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--fuentePrincipal);
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-transform: uppercase;
 }
 
-.footer {
+.btn:hover {
+  background-color: #2c5d6d;
+}
+
+/* Results Display */
+.main-container {
+  padding: 20px;
+  min-height: 80px;
+}
+
+#main {
+  font-family: var(--fuentePrincipal);
+  color: #ffffff;
   text-align: center;
-  font-size: 1rem;
-  font-family: var(--fuenteSecundaria);
-}
-
-.add {
-text-align: left;
-margin-left: 300px;
-margin-top: 25px;
-}
-
-
-@media (max-width:768px) {
-  .add {
-    margin-left: 20%;
-  }
+  font-size: 2.4rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
 }
